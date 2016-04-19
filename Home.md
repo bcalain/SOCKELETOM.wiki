@@ -6,6 +6,24 @@ Sokceletom es una aplicación escrita en lenguage PHP, devenido framework por su
 Su gestión es en forma de ejecución de los scripts, aplicaciones php etc antes mencionados, a los que se les denomina procesos en el ámbito del  sockeletom; estos procesos tiene una cola de ejecución y ellos mismos pueden lanzar la ejecución de otro proceso, sucediendose estas ejecuciones hasta que se finalice la cola o algún proceso finalice el interprete php. Estos procesos pueden dejar datos en forma segura después de morir el proceso y ser leidos, modificados o elimados, estos datos, por procesos que se ejecutan posteriormente en la cola de procesos, esto sucede de forma diámica en objetos contenedores que brinda el sockeletom para este tipo de intercambio como parte de las herramientas que pone el sockeletom al servicio de las aplicaciones que hagan uso del framework.
 
 ### Inicios 
-Sockeletom nace en el año 2006-2007, su nombre inicial fue Esquelemod (Esqueleto Modular),en sus inicios Sockeletom nació como aplicación para gestionar págnas que pudieran conformarse por partes o secciones tan simples como se quisiera, y tantas partes como fuera necesario, la página se ensamblaba con todas estas partes antes mencionadas en el servidor, pero después podían ser accedidas desde el cliente también a nivel de sección sin tener que pedir, refrescar la página en su totalidad. En su desarrollo esta aplicación inicial se convirtió también en una especie de framework pero que de cierta forma restringía las aplicaciones a una estructura de gestión, hasta que fue necesario evolucinar, teniendose que escrbir todo el código desde cero convirtiéndose en el Sockeletom, pasando a ser el Esquelemod un proceso del Sockeletom, con un nuevo nombre "Fundator", y en vías de desarrollo.      
+Sockeletom nace en el año 2006-2007, su nombre inicial fue Esquelemod (Esqueleto Modular),en sus inicios Sockeletom nació como aplicación para gestionar págnas que pudieran conformarse por partes o secciones tan simples como se quisiera, y tantas partes como fuera necesario, la página se ensamblaba con todas estas partes antes mencionadas en el servidor, pero después podían ser accedidas desde el cliente también a nivel de sección sin tener que pedir, refrescar la página en su totalidad. En su desarrollo esta aplicación inicial se convirtió también en una especie de framework pero que de cierta forma restringía las aplicaciones a una estructura de gestión, hasta que fue necesario evolucinar, teniendose que escrbir todo el código desde cero convirtiéndose en el Sockeletom, pasando a ser el Esquelemod un proceso del Sockeletom, con un nuevo nombre "Fundator", y en vías de desarrollo.
 
-       
+### Compatibilidad
+Sockeletom está escrito para ejecutarse en php 5.4 o superior; Respecto a scripts, aplicaciones, clases que se quieran utilizar en el ámbito de sus servicios y herramientas, no hay incompatibilidad alguna mientras se ejecuten en php 5.4 o superior.
+En cuanto a utilización de scripts, clases etc que no son propios del Sockeletom, este sistema fue escrito pensando también en la reutilización de cuanto código se halla escrito fuera de su ámbito de desarrollo:
+- existen los procesos para correr cualquier script o aplicación.
+- existen objetos como contenedores y gestionadores de clases y objetos clientes, facilitando la inyección de dependencias entre otras gestiones.
+- existen otros objetos como herramientas para la gestión de herrores y de datos, utilizando estructuras de datos  y parsers personalizables.        
+
+### Desarrollo      
+**Testeo**
+
+El proyecto está necesitado de testeo con herramientas de reputación para este fin, en su desarollo Sockeletom ha sido testeado pero con herramientas escritas para este fin por su creador.
+
+**Desacoplabilidad**
+ 
+Sockeletom es muy desacoplable, fue creado para gestiones muy modulares y él mismo en su estructura es altamente modular.
+
+**Sobre el Lenguaje**
+
+El tema lenguaje, no el de programación sino el utilizado para nombrar cada clase, propiedad, procedimiento , variable, en el sistema, lo dejo a debate futuro, cuando exista una comunidad de desarrolladores y/o usuarios se decidirá que hacer al respecto; En estos momentos es el español el lenguaje utilizado, ya que es con el que mayor velocidad desarrollan los autores actuales.              
