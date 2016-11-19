@@ -26,4 +26,11 @@ Sockeletom es muy desacoplable, fue creado para gestiones muy modulares y él mi
 
 **Sobre el Lenguaje**
 
-El tema lenguaje, no el de programación sino el utilizado para nombrar cada clase, propiedad, procedimiento , variable, en el sistema, lo dejo a debate futuro, cuando exista una comunidad de desarrolladores y/o usuarios se decidirá que hacer al respecto; En estos momentos es el español el lenguaje utilizado, ya que es con el que mayor velocidad desarrollan los autores actuales.              
+El tema lenguaje, no el de programación sino el utilizado para nombrar cada clase, propiedad, procedimiento , variable, en el sistema, lo dejo a debate futuro, cuando exista una comunidad de desarrolladores y/o usuarios se decidirá que hacer al respecto; En estos momentos es el español el lenguaje utilizado, ya que es con el que mayor velocidad desarrollan los autores actuales.
+
+**Autores**
+* Nombre: Alain Borrell Castellanos
+  email: bcalain@gmail.com
+  web: [LinkedIn](https://es.linkedin.com/in/alain-abc)
+* Nombre: Oscar Luis Inguanzo
+  email: oscarlim@nauta.cu               
